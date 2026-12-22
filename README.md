@@ -1,4 +1,5 @@
 # Substack AI Growth Engine
+![Substack AI Growth Engine](./assets/case-study-overview.webp)
 
 ### Organic Growth · Marketing Engineering · AI Automation
 
@@ -270,7 +271,17 @@ supports long-term audience development.
 - Content optimisation based on audience behaviour
 
 ---
+## Brand and Newsletter Transformation
 
+### Personal Branding — Before and After
+
+![Personal Branding Transformation](./assets/personal-branding.webp)
+
+### Newsletter Design — Before and After
+
+![Newsletter Transformation](./assets/newsletter-transformation.webp)
+
+---
 ## About the Author
 
 **Uliana | Growth Marketing Engineer**
