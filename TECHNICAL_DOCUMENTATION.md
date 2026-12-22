@@ -655,7 +655,37 @@ editorial infrastructure rather than a
 standalone AI content generator.
 
 ---
+---
 
+## Workflow Implementation Screenshots
+
+### 1. Real Estate Research Agent
+
+![Research Agent](./assets/research-agent.webp)
+
+### 2. Article Generation Agent
+
+![Article Generation Agent](./assets/article-agent.webp)
+
+### 3. Notes Generation Agent
+
+![Notes Generation Agent](./assets/notes-agent.webp)
+
+### 4. Published Workflows
+
+![Published Workflows](./assets/published-workflows.webp)
+
+---
+
+## Automated Content Delivery
+
+### Article Delivery via Slack
+
+![Slack Article Delivery](./assets/slack-article-delivery.webp)
+
+### Notes Delivery via Slack
+
+![Slack Notes Delivery](./assets/slack-notes-delivery.webp)
 ## Author
 
 **Uliana — Growth Marketing Engineer**
