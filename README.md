@@ -11,6 +11,13 @@ publication focused on the UAE property market.
 
 ---
 
+## Technical Documentation
+
+For a detailed breakdown of the three AI agents, workflow architecture, data processing, research qualification, testing and deployment, see:
+
+[View Technical Documentation](./TECHNICAL_DOCUMENTATION.md)
+
+---
 ## Project Results
 
 | Metric | Result |
